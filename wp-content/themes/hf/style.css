@@ -1,0 +1,89 @@
+/*
+Theme Name: Holyfamily Nursing
+Theme URI: https://hfconsg.com/
+Author: Logiprompt
+Author URI: https://logiprompt.com/
+Description: Holy Family Nursing College
+Version: 1.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: holyfamily
+Tags: business, startup, portfolio, one-page, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, sticky-post, threaded-comments, translation-ready
+
+
+*/
+
+/* WordPress core alignment helpers */
+.alignleft  { float: left;  margin-right: 1.5em; margin-bottom: 1em; }
+.alignright { float: right; margin-left:  1.5em; margin-bottom: 1em; }
+.aligncenter { display: block; margin-left: auto; margin-right: auto; margin-bottom: 1em; }
+
+/* Pagination */
+.page-numbers { display: inline-flex; align-items: center; justify-content: center; }
+.page-numbers a,
+.page-numbers span {
+    display: inline-block;
+    min-width: 38px;
+    height: 38px;
+    line-height: 38px;
+    text-align: center;
+    margin: 0 3px;
+    border-radius: 4px;
+    font-weight: 600;
+    color: #252840;
+    text-decoration: none;
+    transition: all .2s;
+}
+.page-numbers a:hover,
+.page-numbers .current {
+    background: linear-gradient(90deg, #0f8a5f, #0059b3);
+    color: #fff;
+}
+
+/* Comment form */
+.comment-form input,
+.comment-form textarea {
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 10px 15px;
+    width: 100%;
+    margin-bottom: 15px;
+    font-family: inherit;
+}
+.comment-form .submit {
+    background: linear-gradient(90deg, #0f8a5f, #0059b3);
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Search form */
+.search-form { display: flex; gap: 8px; }
+.search-form .search-field {
+    flex: 1;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 8px 15px;
+}
+.search-form .search-submit {
+    background: #252840;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Footer nav override */
+.footer-navbar { list-style: none; padding: 0; margin: 0; display: inline-flex; flex-wrap: wrap; gap: 0; }
+.footer-navbar li + li::before { content: "|"; margin: 0 12px; opacity: .4; }
+.footer-navbar a { color: rgba(255,255,255,.7); text-decoration: none; transition: color .2s; }
+.footer-navbar a:hover { color: #fff; }
+
+/* Utility gap (Bootstrap 5 fallback) */
+.gap-3 { gap: 1rem !important; }
